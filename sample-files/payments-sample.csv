@@ -1,0 +1,7 @@
+reference,beneficiaryName,beneficiaryAccount,amount,currency
+PAY-2026-001,Adewale Ogunleye,0123456789,150000.00,NGN
+PAY-2026-002,Chioma Nwosu,9876543210,2500.50,USD
+PAY-2026-003,Emeka Obi,12345,5000.00,NGN
+PAY-2026-004,Fatima Bello,1122334455,-300.00,USD
+PAY-2026-005,Tunde Bakare,5544332211,750.00,ZWL
+PAY-2026-006,Grace Adeyemi,6677889900,98000.00,NGN

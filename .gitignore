@@ -1,0 +1,18 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+.env
+
+# Runtime data directories (keep structure, ignore contents)
+data/inbox/*
+data/processed/*
+data/rejected/*
+!data/inbox/.gitkeep
+!data/processed/.gitkeep
+!data/rejected/.gitkeep

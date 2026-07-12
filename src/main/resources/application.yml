@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: payment-file-integration
+
+server:
+  port: 8090
+
+camel:
+  springboot:
+    main-run-controller: true
+
+app:
+  dirs:
+    inbox: data/inbox
+    processed: data/processed
+    rejected: data/rejected
+  payment-api:
+    endpoint: http://localhost:8090/mock-payment-api/payments
